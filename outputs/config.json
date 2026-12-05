@@ -1,0 +1,27 @@
+{
+  "data_end": "2026-06-30",
+  "rf_current": 0.087472,
+  "rf_tax": 0.0,
+  "div_tax": 0.0,
+  "freq": "W-FRI",
+  "periods_per_year": 52,
+  "mu_shrink": 0.5,
+  "weight_cap": 0.2,
+  "sector_cap": 0.5,
+  "risk_profiles": {
+    "Conservative": 10,
+    "Moderate": 5,
+    "Aggressive": 2.5
+  },
+  "max_risky_share": 1.0,
+  "tc_per_side": 0.02,
+  "lot_size": 1,
+  "max_participation": 0.2,
+  "div_mode": "actual_plus_estimated",
+  "tangency_robust": {
+    "exp_return": 0.2705180854715079,
+    "vol": 0.13480999524194218,
+    "sharpe": 1.3578079662639027
+  },
+  "rf_is_historical": true
+}

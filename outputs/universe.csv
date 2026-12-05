@@ -1,0 +1,23 @@
+code,name,sector,last_price,adv_12m_kes,pct_days_traded_12m
+SCOM,Safaricom Plc,Telecommunication,34.05,212313174.15441766,1.0
+EQTY,Equity Group Holdings Plc,Banking,80.0,173344950.72188756,1.0
+KCB,KCB Group Plc,Banking,78.75,133010626.00863454,1.0
+EABL,East African Breweries Ltd,Manufacturing and Allied,269.0,36398984.828313254,1.0
+COOP,Co-operative Bank of Kenya Ltd,Banking,34.3,25762474.93192771,1.0
+SBIC,Stanbic Holdings Plc,Banking,280.25,24800372.14558233,1.0
+SCBK,Standard Chartered Bank Kenya Ltd,Banking,327.75,19441231.623493977,1.0
+ABSA,ABSA Bank Kenya Plc,Banking,32.05,21103804.57369478,1.0
+BAT,British American Tobacco Kenya Plc,Manufacturing and Allied,548.0,15941796.856425703,1.0
+NCBA,NCBA Group Plc,Banking,89.5,22909502.25803213,1.0
+KPLC,Kenya Power and Lighting Company Plc,Energy and Petroleum,17.15,18270865.83313253,1.0
+IMH,I & M Holdings Plc,Banking,69.5,18353651.993975904,1.0
+KEGN,Kenya Electricity Generating Company Plc,Energy and Petroleum,9.76,16735019.029759035,0.9959839357429718
+DTK,Diamond Trust Bank Kenya Ltd,Banking,145.0,11952353.808232931,1.0
+KNRE,Kenya Re-Insurance Corporation Ltd,Insurance,3.33,8756810.8924498,1.0
+HFCK,HFCB Group Plc,Banking,9.88,6398370.1867469875,1.0
+BRIT,Britam Holdings Plc,Insurance,12.55,2811439.3973895586,1.0
+JUB,Jubilee Holdings Ltd,Insurance,360.75,4009185.610441767,0.9759036144578314
+LBTY,Liberty Kenya Holdings Ltd,Insurance,8.94,362715.5035742971,1.0
+NSE,Nairobi Securities Exchange Plc,Investment Services,19.6,3943134.3399598394,1.0
+CTUM,Centum Investment Company Plc,Investment,14.5,1354882.9429718875,1.0
+UMME,Umeme Ltd,Energy and Petroleum,7.36,2319025.2672690763,1.0

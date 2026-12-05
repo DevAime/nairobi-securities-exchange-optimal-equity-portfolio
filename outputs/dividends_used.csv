@@ -1,0 +1,118 @@
+code,ex_date,amount,kind,source,applied_on
+BAT,2026-05-11,60.0,final,mystocks calendar (payment date - 30d),2026-05-11
+BOC,2026-06-18,10.35,final,mystocks calendar (payment date - 30d),2026-06-18
+CGEN,2026-06-22,3.12,final,mystocks calendar (book closure),2026-06-22
+CIC,2026-05-07,0.13,final,mystocks calendar (payment date - 30d),2026-05-07
+COOP,2026-05-04,1.5,final,mystocks calendar (payment date - 30d),2026-05-04
+CRWN,2026-06-24,3.0,first and final,mystocks calendar (book closure),2026-06-24
+DTK,2026-05-25,9.0,final,mystocks calendar (payment date - 30d),2026-05-25
+EQTY,2026-05-28,5.75,final,mystocks calendar (payment date - 30d),2026-05-28
+JUB,2026-06-09,13.0,final,mystocks calendar (book closure),2026-06-09
+KNRE,2026-06-17,0.15,final,mystocks calendar (book closure),2026-06-17
+KUKZ,2026-05-14,16.0,first and final,mystocks calendar (payment date - 30d),2026-05-14
+LBTY,2026-06-11,0.5,final,mystocks calendar (book closure),2026-06-11
+NSE,2026-06-29,1.0,first and final,mystocks calendar (payment date - 30d),2026-06-29
+SCOM,2024-08-01,0.65,final,manual CSV,2024-08-01
+SCOM,2025-03-04,0.55,interim,manual CSV,2025-03-04
+SCOM,2025-08-01,0.65,final,manual CSV,2025-08-01
+SCOM,2026-02-26,0.85,interim,manual CSV,2026-02-26
+TOTL,2026-06-22,3.45,final,mystocks calendar (book closure),2026-06-22
+TPSE,2026-06-24,0.35,final,mystocks calendar (book closure),2026-06-24
+ABSA,2025-09-16,0.3634945397815913,interim,"estimated (1.6% yield, copied from 2026-09-16)",2025-09-16
+ABSA,2024-09-16,0.22152886115444617,interim,"estimated (1.6% yield, copied from 2026-09-16)",2024-09-16
+ABSA,2023-09-16,0.18330733229329174,interim,"estimated (1.6% yield, copied from 2026-09-16)",2023-09-18
+ABSA,2022-09-16,0.1809672386895476,interim,"estimated (1.6% yield, copied from 2026-09-16)",2022-09-16
+BAT,2025-08-26,8.065693430656934,interim,"estimated (1.8% yield, copied from 2026-08-26)",2025-08-26
+BAT,2024-08-26,6.236313868613138,interim,"estimated (1.8% yield, copied from 2026-08-26)",2024-08-26
+BAT,2023-08-26,7.664233576642335,interim,"estimated (1.8% yield, copied from 2026-08-26)",2023-08-28
+BAT,2022-08-26,8.02919708029197,interim,"estimated (1.8% yield, copied from 2026-08-26)",2022-08-26
+CARB,2025-11-25,1.8606060606060606,final,"estimated (6.1% yield, copied from 2026-11-25)",2025-11-25
+CARB,2024-11-25,1.2151515151515153,final,"estimated (6.1% yield, copied from 2026-11-25)",2024-11-25
+CARB,2023-11-25,1.0151515151515151,final,"estimated (6.1% yield, copied from 2026-11-25)",2023-11-27
+CARB,2022-11-25,0.8242424242424242,final,"estimated (6.1% yield, copied from 2026-11-25)",2022-11-25
+CIC,2025-05-07,0.08264705882352942,final,"estimated (2.9% yield, copied from 2026-05-07)",2025-05-07
+CIC,2024-05-07,0.06323529411764706,final,"estimated (2.9% yield, copied from 2026-05-07)",2024-05-07
+CIC,2023-05-07,0.05441176470588236,final,"estimated (2.9% yield, copied from 2026-05-07)",2023-05-08
+CIC,2022-05-07,0.06411764705882354,final,"estimated (2.9% yield, copied from 2026-05-07)",2022-05-09
+COOP,2025-05-04,0.7309644670050761,final,"estimated (5.1% yield, copied from 2026-05-04)",2025-05-05
+COOP,2025-11-23,1.0473760932944607,interim,"estimated (4.4% yield, copied from 2026-11-23)",2025-11-24
+COOP,2024-05-04,0.6192893401015228,final,"estimated (5.1% yield, copied from 2026-05-04)",2024-05-06
+COOP,2024-11-23,0.6144314868804666,interim,"estimated (4.4% yield, copied from 2026-11-23)",2024-11-25
+COOP,2023-05-04,0.6497461928934011,final,"estimated (5.1% yield, copied from 2026-05-04)",2023-05-04
+COOP,2023-11-23,0.5094752186588922,interim,"estimated (4.4% yield, copied from 2026-11-23)",2023-11-23
+COOP,2022-05-04,0.6370558375634519,final,"estimated (5.1% yield, copied from 2026-05-04)",2022-05-04
+COOP,2022-11-23,0.5510204081632654,interim,"estimated (4.4% yield, copied from 2026-11-23)",2022-11-23
+CTUM,2025-10-19,0.3562758620689655,special,"estimated (2.5% yield, copied from 2026-10-19)",2025-10-21
+CTUM,2024-10-19,0.23735172413793104,special,"estimated (2.5% yield, copied from 2026-10-19)",2024-10-22
+CTUM,2023-10-19,0.22295172413793105,special,"estimated (2.5% yield, copied from 2026-10-19)",2023-10-19
+CTUM,2022-10-19,0.2269241379310345,special,"estimated (2.5% yield, copied from 2026-10-19)",2022-10-19
+DTK,2025-05-25,4.909090909090909,final,"estimated (6.4% yield, copied from 2026-05-25)",2025-05-26
+DTK,2024-05-25,3.2085561497326207,final,"estimated (6.4% yield, copied from 2026-05-25)",2024-05-27
+DTK,2023-05-25,2.8844919786096264,final,"estimated (6.4% yield, copied from 2026-05-25)",2023-05-25
+DTK,2022-05-25,3.2085561497326207,final,"estimated (6.4% yield, copied from 2026-05-25)",2022-05-25
+EABL,2025-10-15,6.8888475836431216,final,"estimated (3.2% yield, copied from 2026-10-15)",2025-10-15
+EABL,2024-10-15,5.255576208178438,final,"estimated (3.2% yield, copied from 2026-10-15)",2024-10-15
+EABL,2023-10-15,4.075092936802974,final,"estimated (3.2% yield, copied from 2026-10-15)",2023-10-16
+EABL,2022-10-15,5.49814126394052,final,"estimated (3.2% yield, copied from 2026-10-15)",2022-10-17
+EQTY,2025-05-28,3.4539655172413792,final,"estimated (7.9% yield, copied from 2026-05-28)",2025-05-28
+EQTY,2024-05-28,3.4301724137931036,final,"estimated (7.9% yield, copied from 2026-05-28)",2024-05-28
+EQTY,2023-05-28,2.9265517241379313,final,"estimated (7.9% yield, copied from 2026-05-28)",2023-05-29
+IMH,2025-12-11,1.1368705035971223,interim,"estimated (2.5% yield, copied from 2026-12-11)",2025-12-11
+IMH,2024-12-11,0.7793165467625899,interim,"estimated (2.5% yield, copied from 2026-12-11)",2024-12-11
+IMH,2023-12-11,0.44064748201438847,interim,"estimated (2.5% yield, copied from 2026-12-11)",2023-12-11
+IMH,2022-12-11,0.42176258992805754,interim,"estimated (2.5% yield, copied from 2026-12-11)",2022-12-13
+JUB,2025-06-09,7.510362694300518,final,"estimated (3.4% yield, copied from 2026-06-09)",2025-06-09
+JUB,2025-09-03,1.665973665973666,interim,"estimated (0.6% yield, copied from 2026-09-03)",2025-09-03
+JUB,2024-06-09,6.213730569948186,final,"estimated (3.4% yield, copied from 2026-06-09)",2024-06-10
+JUB,2024-09-03,0.8482328482328483,interim,"estimated (0.6% yield, copied from 2026-09-03)",2024-09-03
+JUB,2023-06-09,6.314766839378239,final,"estimated (3.4% yield, copied from 2026-06-09)",2023-06-09
+JUB,2023-09-03,0.9757449757449758,interim,"estimated (0.6% yield, copied from 2026-09-03)",2023-09-04
+JUB,2022-06-09,8.924870466321243,final,"estimated (3.4% yield, copied from 2026-06-09)",2022-06-09
+JUB,2022-09-03,1.331947331947332,interim,"estimated (0.6% yield, copied from 2026-09-03)",2022-09-05
+KCB,2025-08-31,2.066666666666667,interim,"estimated (3.8% yield, copied from 2026-08-31)",2025-09-01
+KCB,2024-08-31,1.2095238095238097,interim,"estimated (3.8% yield, copied from 2026-08-31)",2024-09-02
+KCB,2023-08-31,0.8990476190476192,interim,"estimated (3.8% yield, copied from 2026-08-31)",2023-08-31
+KCB,2022-08-31,1.5561904761904763,interim,"estimated (3.8% yield, copied from 2026-08-31)",2022-08-31
+KEGN,2025-10-27,0.7653688524590164,final,"estimated (7.7% yield, copied from 2026-10-27)",2025-10-27
+KEGN,2024-10-27,0.24436475409836067,final,"estimated (7.7% yield, copied from 2026-10-27)",2024-10-28
+KEGN,2022-10-27,0.2612704918032787,final,"estimated (7.7% yield, copied from 2026-10-27)",2022-10-27
+KNRE,2025-06-17,0.08029411764705884,final,"estimated (4.4% yield, copied from 2026-06-17)",2025-06-17
+KNRE,2024-06-17,0.12352941176470589,final,"estimated (4.4% yield, copied from 2026-06-17)",2024-06-18
+KNRE,2023-06-17,0.08735294117647059,final,"estimated (4.4% yield, copied from 2026-06-17)",2023-06-19
+KNRE,2022-06-17,0.08955882352941176,final,"estimated (4.4% yield, copied from 2026-06-17)",2022-06-17
+KPLC,2025-11-25,0.972594752186589,final,"estimated (7.0% yield, copied from 2026-11-25)",2025-11-25
+KPLC,2024-11-25,0.3008746355685131,final,"estimated (7.0% yield, copied from 2026-11-25)",2024-11-25
+KPLC,2023-11-25,0.10075801749271136,final,"estimated (7.0% yield, copied from 2026-11-25)",2023-11-27
+KPLC,2022-11-25,0.10635568513119534,final,"estimated (7.0% yield, copied from 2026-11-25)",2022-11-25
+LBTY,2025-06-11,0.5281690140845071,final,"estimated (5.0% yield, copied from 2026-06-11)",2025-06-11
+LBTY,2024-06-11,0.28269617706237427,final,"estimated (5.0% yield, copied from 2026-06-11)",2024-06-11
+LBTY,2023-06-11,0.21881287726358148,final,"estimated (5.0% yield, copied from 2026-06-11)",2023-06-12
+LBTY,2022-06-11,0.2625754527162978,final,"estimated (5.0% yield, copied from 2026-06-11)",2022-06-13
+NCBA,2025-08-26,2.6606145251396645,interim,"estimated (4.2% yield, copied from 2026-08-26)",2025-08-26
+NCBA,2024-08-26,1.7618715083798882,interim,"estimated (4.2% yield, copied from 2026-08-26)",2024-08-26
+NCBA,2023-08-26,1.6047486033519551,interim,"estimated (4.2% yield, copied from 2026-08-26)",2023-08-28
+NSE,2025-06-29,0.438676844783715,first and final,"estimated (5.1% yield, copied from 2026-06-29)",2025-06-30
+NSE,2024-06-29,0.2982188295165395,first and final,"estimated (5.1% yield, copied from 2026-06-29)",2024-07-01
+NSE,2023-06-29,0.3033078880407125,first and final,"estimated (5.1% yield, copied from 2026-06-29)",2023-06-29
+NSE,2022-06-29,0.33587786259541985,first and final,"estimated (5.1% yield, copied from 2026-06-29)",2022-06-29
+SBIC,2025-08-28,1.0782158786797502,interim,"estimated (0.6% yield, copied from 2026-08-28)",2025-08-28
+SBIC,2024-08-28,0.7139339875111508,interim,"estimated (0.6% yield, copied from 2026-08-28)",2024-08-28
+SBIC,2023-08-28,0.6539518287243532,interim,"estimated (0.6% yield, copied from 2026-08-28)",2023-08-28
+SBIC,2022-08-28,0.5793398751115075,interim,"estimated (0.6% yield, copied from 2026-08-28)",2022-08-29
+SCBK,2025-09-08,7.592295957284516,interim,"estimated (2.6% yield, copied from 2026-09-08)",2025-09-08
+SCBK,2024-09-08,5.446224256292906,interim,"estimated (2.6% yield, copied from 2026-09-08)",2024-09-09
+SCBK,2023-09-08,4.214340198321891,interim,"estimated (2.6% yield, copied from 2026-09-08)",2023-09-08
+SCBK,2022-09-08,3.650266971777269,interim,"estimated (2.6% yield, copied from 2026-09-08)",2022-09-08
+SCOM,2024-02-26,0.3574159021406727,interim,"estimated (2.6% yield, copied from 2026-02-26)",2024-02-26
+SCOM,2023-02-26,0.6069571865443425,interim,"estimated (2.6% yield, copied from 2026-02-26)",2023-02-27
+SCOM,2023-07-31,0.5707782672540381,final,"estimated (3.4% yield, copied from 2026-07-31)",2023-07-31
+SCOM,2022-02-26,0.9266819571865441,interim,"estimated (2.6% yield, copied from 2026-02-26)",2022-02-28
+SCOM,2022-07-31,1.0115271659324523,final,"estimated (3.4% yield, copied from 2026-07-31)",2022-08-01
+TOTL,2025-06-22,1.8123417721518986,final,"estimated (7.3% yield, copied from 2026-06-22)",2025-06-23
+TOTL,2024-06-22,1.7068037974683543,final,"estimated (7.3% yield, copied from 2026-06-22)",2024-06-24
+TOTL,2023-06-22,1.4702531645569619,final,"estimated (7.3% yield, copied from 2026-06-22)",2023-06-22
+TOTL,2022-06-22,1.7031645569620253,final,"estimated (7.3% yield, copied from 2026-06-22)",2022-06-22
+WTK,2025-07-29,22.95631825273011,first and final,"estimated (9.4% yield, copied from 2026-07-29)",2025-07-29
+WTK,2024-07-29,24.617784711388456,first and final,"estimated (9.4% yield, copied from 2026-07-29)",2024-07-29
+WTK,2023-07-29,22.254290171606865,first and final,"estimated (9.4% yield, copied from 2026-07-29)",2023-07-31
+WTK,2022-07-29,14.22776911076443,first and final,"estimated (9.4% yield, copied from 2026-07-29)",2022-07-29

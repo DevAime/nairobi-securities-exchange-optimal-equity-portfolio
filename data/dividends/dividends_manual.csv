@@ -1,0 +1,5 @@
+code,ex_date,book_closure,amount,kind,source_note
+SCOM,2026-02-26,,0.85,interim,stockanalysis.com / mansamarkets.com dividend history
+SCOM,2025-08-01,,0.65,final,stockanalysis.com / africanfinancials.com
+SCOM,2025-03-04,,0.55,interim,stockanalysis.com / africanfinancials.com
+SCOM,2024-08-01,,0.65,final,africanfinancials.com

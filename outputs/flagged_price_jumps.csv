@@ -1,0 +1,85 @@
+date,code,name,prev_close,close,adjusted,raw_return,dividend,action,in_universe
+2022-05-30,EQTY,Equity Group Holdings Plc,44.0,45.2,,0.027272727272727337,3.4896551724137934,estimated dividend dropped (no price drop),True
+2022-06-22,NMG,Nation Media Group Plc,20.0,16.5,,-0.17500000000000004,0.0,neutralised - check,False
+2022-06-22,PORT,East African Portland Cement Ltd,7.68,8.8,,0.14583333333333348,0.0,neutralised - check,False
+2022-06-22,SCAN,WPP ScanGroup Plc,3.43,3.03,,-0.11661807580174932,0.0,neutralised - check,False
+2022-06-22,SMER,Sameer Africa Plc,3.28,3.84,,0.1707317073170731,0.0,neutralised - check,False
+2022-06-30,EABL,East African Breweries Ltd,110.0,137.25,,0.2477272727272728,0.0,neutralised - check,True
+2022-06-30,KAPC,Kapchorua Tea Kenya Plc,89.0,107.0,,0.202247191011236,0.0,neutralised - check,False
+2022-06-30,SMER,Sameer Africa Plc,4.35,3.8,,-0.12643678160919536,0.0,neutralised - check,False
+2022-07-05,CTUM,Centum Investment Company Plc,9.02,10.3,,0.14190687361419085,0.0,neutralised - check,True
+2022-07-05,HFCK,HFCB Group Plc,3.31,3.74,,0.12990936555891253,0.0,neutralised - check,True
+2022-07-05,TCL,Trans-Century Plc,1.15,1.0,,-0.13043478260869557,0.0,neutralised - check,False
+2022-07-26,CTUM,Centum Investment Company Plc,9.94,8.0,,-0.1951710261569416,0.0,neutralised - check,True
+2022-08-26,NCBA,NCBA Group Plc,26.6,28.55,,0.07330827067669166,1.1962290502793296,estimated dividend dropped (no price drop),True
+2022-10-14,EABL,East African Breweries Ltd,138.0,170.0,,0.2318840579710144,0.0,neutralised - check,True
+2022-11-23,NBV,Nairobi Business Ventures Ltd,3.85,3.43,,-0.10909090909090902,0.0,neutralised - check,False
+2022-11-28,CARB,Carbacid Investments Plc,13.6,12.15,,-0.10661764705882348,0.0,neutralised - check,False
+2023-03-22,KUKZ,Kakuzi Plc,384.25,240.0,,-0.3754066363044892,0.0,neutralised - check,False
+2023-04-12,CABL,East African Cables Plc,0.82,0.91,,0.10975609756097571,0.0,neutralised - check,False
+2023-04-28,BAMB,Bamburi Cement Ltd,28.0,24.05,,-0.14107142857142851,0.0,neutralised - check,False
+2023-05-02,ABSA,ABSA Bank Kenya Plc,12.15,10.7,,-0.11934156378600835,0.0,neutralised - check,True
+2023-05-25,COOP,Co-operative Bank of Kenya Ltd,12.5,11.15,,-0.10799999999999998,0.0,neutralised - check,True
+2023-06-29,WTK,Williamson Tea Kenya Plc,208.0,232.75,,0.11899038461538458,0.0,neutralised - check,False
+2023-10-04,WTK,Williamson Tea Kenya Plc,205.0,229.5,,0.11951219512195133,0.0,neutralised - check,False
+2023-10-27,KEGN,Kenya Electricity Generating Company Plc,2.14,2.29,,0.07009345794392519,0.1759733606557377,estimated dividend dropped (no price drop),True
+2023-12-01,FTGH,Flame Tree Group Holdings Ltd,1.17,1.0,,-0.14529914529914523,0.0,neutralised - check,False
+2023-12-01,LBTY,Liberty Kenya Holdings Ltd,3.5,3.91,,0.11714285714285722,0.0,neutralised - check,True
+2023-12-01,OCH,Olympia Capital Holdings Ltd,2.8,3.1,,0.1071428571428572,0.0,neutralised - check,False
+2024-01-09,EGAD,Eaagads Ltd,13.95,11.8,,-0.15412186379928305,0.0,neutralised - check,False
+2024-01-09,NBV,Nairobi Business Ventures Ltd,2.46,2.16,,-0.12195121951219501,0.0,neutralised - check,False
+2024-01-26,EABL,East African Breweries Ltd,118.25,104.5,,-0.11627906976744184,0.0,neutralised - check,True
+2024-02-02,NBV,Nairobi Business Ventures Ltd,2.11,2.46,,0.16587677725118488,0.0,neutralised - check,False
+2024-04-19,IMH,I & M Holdings Plc,21.7,19.05,,-0.12211981566820274,0.0,neutralised - check,True
+2024-04-30,COOP,Co-operative Bank of Kenya Ltd,14.05,12.45,,-0.11387900355871894,0.0,neutralised - check,True
+2024-05-02,ABSA,ABSA Bank Kenya Plc,13.75,12.3,,-0.10545454545454536,0.0,neutralised - check,True
+2024-05-27,BAMB,Bamburi Cement Ltd,48.0,41.55,,-0.13437500000000002,0.0,neutralised - check,False
+2024-05-30,KNRE,Kenya Re-Insurance Corporation Ltd,2.08,2.44,,0.1730769230769229,0.0,neutralised - check,True
+2024-06-26,KNRE,Kenya Re-Insurance Corporation Ltd,2.83,1.43,,-0.4946996466431096,0.0,neutralised - check,True
+2024-07-11,BAMB,Bamburi Cement Ltd,45.0,57.75,,0.28333333333333344,0.0,neutralised - check,False
+2024-08-21,IMH,I & M Holdings Plc,20.6,34.25,,0.6626213592233008,0.0,neutralised - check,True
+2024-08-23,HFCK,HFCB Group Plc,3.97,4.49,,0.1309823677581865,0.0,neutralised - check,True
+2024-08-30,BAMB,Bamburi Cement Ltd,70.0,77.5,,0.1071428571428572,0.0,neutralised - check,False
+2024-09-23,BAMB,Bamburi Cement Ltd,80.5,62.5,,-0.22360248447204967,0.0,neutralised - check,False
+2024-10-16,IMH,I & M Holdings Plc,25.05,29.4,,0.17365269461077837,0.0,neutralised - check,True
+2024-10-29,KEGN,Kenya Electricity Generating Company Plc,3.15,4.13,,0.3111111111111111,0.0,neutralised - check,True
+2024-10-29,KPLC,Kenya Power and Lighting Company Plc,3.5,5.24,,0.4971428571428571,0.0,neutralised - check,True
+2024-11-13,HFCK-R,HFCK-R,4.0,3.15,,-0.21250000000000002,0.0,neutralised - check,False
+2024-11-14,HFCK-R,HFCK-R,3.15,0.16,,-0.9492063492063492,0.0,neutralised - check,False
+2024-11-15,HFCK-R,HFCK-R,0.16,0.05,,-0.6875,0.0,neutralised - check,False
+2024-11-20,HFCK-R,HFCK-R,0.05,0.01,,-0.8,0.0,neutralised - check,False
+2024-11-25,HFCK-R,HFCK-R,0.01,0.02,,1.0,0.0,neutralised - check,False
+2024-11-26,HFCK-R,HFCK-R,0.02,0.01,,-0.5,0.0,neutralised - check,False
+2024-11-29,KEGN,Kenya Electricity Generating Company Plc,3.98,3.46,,-0.1306532663316583,0.0,neutralised - check,True
+2024-12-03,KPLC,Kenya Power and Lighting Company Plc,4.45,3.57,,-0.19775280898876413,0.0,neutralised - check,True
+2024-12-06,BAMB,Bamburi Cement Ltd,56.5,47.2,,-0.16460176991150433,0.0,neutralised - check,False
+2024-12-18,BAMB,Bamburi Cement Ltd,52.0,65.0,,0.25,0.0,neutralised - check,False
+2024-12-19,BAMB,Bamburi Cement Ltd,65.0,53.0,,-0.18461538461538463,0.0,neutralised - check,False
+2025-01-21,TCL,Trans-Century Plc,0.55,0.72,,0.30909090909090886,0.0,neutralised - check,False
+2025-01-31,KPLC,Kenya Power and Lighting Company Plc,6.78,7.56,,0.11504424778761058,0.0,neutralised - check,True
+2025-02-28,BAMB,Bamburi Cement Ltd,56.5,47.2,,-0.16460176991150433,0.0,neutralised - check,False
+2025-03-19,SCBK,Standard Chartered Bank Kenya Ltd,270.5,305.5,,0.12939001848428844,0.0,neutralised - check,True
+2025-03-26,LBTY,Liberty Kenya Holdings Ltd,8.34,10.4,,0.2470023980815348,0.0,neutralised - check,True
+2025-03-28,KNRE,Kenya Re-Insurance Corporation Ltd,2.07,1.61,,-0.2222222222222221,0.0,neutralised - check,True
+2025-05-13,BAMB,Bamburi Cement Ltd,47.2,56.5,,0.19703389830508478,0.0,neutralised - check,False
+2025-05-22,BAMB,Bamburi Cement Ltd,54.0,47.2,,-0.12592592592592589,0.0,neutralised - check,False
+2025-05-26,BAT,British American Tobacco Kenya Plc,399.25,354.0,,-0.113337507827176,0.0,neutralised - check,True
+2025-06-23,CABL,East African Cables Plc,1.71,1.0,,-0.41520467836257313,0.0,neutralised - check,False
+2025-06-23,TCL,Trans-Century Plc,1.12,0.71,,-0.3660714285714287,0.0,neutralised - check,False
+2025-06-24,UMME,Umeme Ltd,12.35,19.25,,0.5587044534412955,0.0,neutralised - check,True
+2025-07-15,UMME,Umeme Ltd,20.6,15.75,,-0.2354368932038835,0.0,neutralised - check,True
+2025-08-25,BOC,BOC Kenya Plc,90.75,100.5,,0.1074380165289257,0.0,neutralised - check,False
+2025-08-27,KQ,Kenya Airways Plc,4.99,4.0,,-0.19839679358717444,0.0,neutralised - check,False
+2025-09-26,EGAD,Eaagads Ltd,18.0,20.0,,0.11111111111111116,0.0,neutralised - check,False
+2025-10-13,LIMT,Limuru Tea Plc,380.0,339.5,,-0.1065789473684211,0.0,neutralised - check,False
+2025-10-14,LIMT,Limuru Tea Plc,339.5,380.0,,0.11929307805596467,0.0,neutralised - check,False
+2025-10-14,WTK,Williamson Tea Kenya Plc,302.0,238.0,,-0.21192052980132448,0.0,neutralised - check,False
+2025-10-29,AMAC,Africa Mega Agricorp Plc,70.0,58.5,,-0.16428571428571426,0.0,neutralised - check,False
+2025-10-30,AMAC,Africa Mega Agricorp Plc,58.5,70.25,,0.2008547008547008,0.0,neutralised - check,False
+2025-10-31,AMAC,Africa Mega Agricorp Plc,70.25,59.75,,-0.14946619217081847,0.0,neutralised - check,False
+2025-12-18,EABL,East African Breweries Ltd,252.0,299.75,,0.18948412698412698,0.0,neutralised - check,True
+2025-12-19,SCAN,WPP ScanGroup Plc,2.61,2.23,,-0.14559386973180077,0.0,neutralised - check,False
+2026-02-24,CIC,CIC Insurance Group Ltd,6.14,5.04,,-0.17915309446254069,0.0,neutralised - check,False
+2026-03-11,NMG,Nation Media Group Plc,13.25,15.8,,0.1924528301886792,0.0,neutralised - check,False
+2026-04-30,CGEN,Car and General (K) Ltd,65.0,73.0,,0.12307692307692308,0.0,neutralised - check,False
+2026-06-26,WTK,Williamson Tea Kenya Plc,132.75,150.25,,0.13182674199623357,0.0,neutralised - check,False
